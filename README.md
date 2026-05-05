@@ -26,7 +26,7 @@ A **bootloader** is a small piece of firmware that runs immediately after the mi
 
 ---
 
-## 🧠 Key Concepts Covered
+## Key Concepts Covered
 
 * Microcontroller architecture
 * Flash vs RAM memory
@@ -118,6 +118,6 @@ Through this project, I aim to:
 
 ---
 
-## ⭐ Note
+## Note
 
 This project is part of my learning journey in embedded systems and firmware development.
